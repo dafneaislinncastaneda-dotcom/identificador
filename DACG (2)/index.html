@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arteli — Diseño que Conecta</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Google Fonts: Montserrat + Gilroy-like via DM Sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar">
+    <a href="#inicio" class="nav-logo">arteli<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#perfiles">Diseñadores</a></li>
+      <li><a href="#ofertas">Ofertas</a></li>
+      <li><a href="#proceso">Cómo Funciona</a></li>
+      <li><a href="#contacto">Soporte</a></li>
+    </ul>
+    <a href="#ofertas" class="nav-cta">Ver Proyectos →</a>
+    <button class="hamburger" aria-label="Menú">☰</button>
+  </nav>
+
+  <!-- ===================== SECCIÓN 1: INICIO ===================== -->
+  <!-- Inspirada en foto 1: fondo lima/verde neón, tipografía bold, estilo moderno con bloque de acento -->
+  <section id="inicio" class="hero">
+    <div class="hero-bg-accent"></div>
+    <div class="hero-content">
+      <div class="hero-badge">Plataforma de diseño profesional</div>
+      <h1 class="hero-title">
+        Conectamos <span class="highlight">talento</span><br/>
+        en diseño con<br/>
+        proyectos <span class="highlight-outline">reales</span>
+      </h1>
+      <p class="hero-desc">
+        Nuestra plataforma es un espacio digital donde las tareas y proyectos de diseño se ofertan
+        de manera clara, estructurada y profesional, permitiendo que especialistas en distintas áreas
+        encuentren oportunidades alineadas con su expertise.
+      </p>
+      <div class="hero-actions">
+        <a href="#ofertas" class="btn-primary">Explorar proyectos <span class="btn-arrow">↗</span></a>
+        <a href="#perfiles" class="btn-ghost">Ver diseñadores</a>
+      </div>
+    </div>
+    <!-- Visual derecho: foto 7 + stats flotantes -->
+    <div class="hero-visual-col">
+      <div class="hero-img-wrapper">
+        <img src="7.jpg" alt="Diseñador creativo" class="hero-photo" />
+        <!-- Stats flotantes sobre la imagen -->
+        <div class="float-stat float-stat-1">
+          <span class="stat-number">500+</span>
+          <span class="stat-label">Proyectos completados</span>
+        </div>
+        <div class="float-stat float-stat-2 accent-lime">
+          <span class="stat-number">98%</span>
+          <span class="stat-label">Clientes satisfechos</span>
+          <div class="stat-arrow">↗</div>
+        </div>
+        <div class="float-stat float-stat-3">
+          <span class="stat-number">120</span>
+          <span class="stat-label">Diseñadores activos</span>
+        </div>
+        <div class="float-stat float-stat-4 accent-dark">
+          <span class="stat-number">3</span>
+          <span class="stat-label">Especialidades</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECCIÓN 2: PERFILES ===================== -->
+  <!-- Inspirada en foto 2: split layout, bloque de acento amarillo neón, gris y negro -->
+  <section id="perfiles" class="profiles">
+    <div class="profiles-header">
+      <p class="section-label">02 — Especialistas</p>
+      <h2>Conoce a los<br/><span class="highlight">diseñadores</span></h2>
+      <p class="section-sub">Cada perfil domina su área con precisión y pasión creativa.</p>
+    </div>
+
+    <!-- Perfil 1: Branding -->
+    <div class="profile-card profile-split">
+      <div class="profile-visual brand-visual">
+        <img src="8.jpg" alt="Branding Design" class="profile-bg-img" />
+        <div class="profile-img-overlay brand-overlay"></div>
+        <div class="profile-tag">Branding Expert</div>
+      </div>
+      <div class="profile-info">
+        <h3>Diseñador de Identidad Corporativa</h3>
+        <p class="profile-desc">
+          Especialista en crear el ADN visual de una marca. No solo diseña logotipos, sino que
+          desarrolla sistemas gráficos cohesivos que comunican la esencia de cada empresa.
+        </p>
+        <div class="skills-block">
+          <span class="skill-pill">Estrategia de marca</span>
+          <span class="skill-pill">Psicología del color</span>
+          <span class="skill-pill">Tipografía avanzada</span>
+          <span class="skill-pill">Manuales de marca</span>
+          <span class="skill-pill">Coherencia visual</span>
+        </div>
+        <p class="profile-focus">
+          <strong>Enfoque:</strong> Garantizar que la marca sea reconocible y transmita los valores
+          correctos en todos los medios.
+        </p>
+        <a href="#ofertas" class="btn-profile">Ver proyectos disponibles →</a>
+      </div>
+    </div>
+
+    <!-- Perfil 2: UX/UI -->
+    <div class="profile-card profile-split reverse">
+      <div class="profile-visual uxui-visual">
+        <img src="10.jpg" alt="UX/UI Design" class="profile-bg-img" />
+        <div class="profile-img-overlay uxui-overlay"></div>
+        <div class="profile-tag">UX/UI Designer</div>
+      </div>
+      <div class="profile-info">
+        <h3>Diseñador UX/UI</h3>
+        <p class="profile-desc">
+          Experto en entornos digitales (webs y apps). Combina la funcionalidad (UX) con la
+          estética (UI) para crear interfaces intuitivas y atractivas que deleitan al usuario.
+        </p>
+        <div class="skills-block">
+          <span class="skill-pill">Investigación de usuarios</span>
+          <span class="skill-pill">Prototipado Figma/XD</span>
+          <span class="skill-pill">Usabilidad</span>
+          <span class="skill-pill">Arquitectura de información</span>
+          <span class="skill-pill">Diseño de interacción</span>
+        </div>
+        <p class="profile-focus">
+          <strong>Enfoque:</strong> Lograr que la navegación sea sencilla y agradable para el usuario final.
+        </p>
+        <a href="#ofertas" class="btn-profile">Ver proyectos disponibles →</a>
+      </div>
+    </div>
+
+    <!-- Perfil 3: Motion -->
+    <div class="profile-card profile-split">
+      <div class="profile-visual motion-visual">
+        <img src="9.jpg" alt="Motion Graphics" class="profile-bg-img" />
+        <div class="profile-img-overlay motion-overlay"></div>
+        <div class="profile-tag">Motion Designer</div>
+      </div>
+      <div class="profile-info">
+        <h3>Diseñador de Motion Graphics</h3>
+        <p class="profile-desc">
+          Experto en dar vida a gráficos mediante animaciones, video y sonido. Transforma ideas
+          estáticas en narrativas visuales que capturan y retienen la atención.
+        </p>
+        <div class="skills-block">
+          <span class="skill-pill">After Effects</span>
+          <span class="skill-pill">Premiere Pro</span>
+          <span class="skill-pill">Modelado 3D</span>
+          <span class="skill-pill">Narrativa visual</span>
+          <span class="skill-pill">Sincronización de audio</span>
+        </div>
+        <p class="profile-focus">
+          <strong>Enfoque:</strong> Crear contenidos dinámicos para publicidad, redes sociales,
+          tráilers o presentaciones interactivas.
+        </p>
+        <a href="#ofertas" class="btn-profile">Ver proyectos disponibles →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECCIÓN 3: OFERTAS ===================== -->
+  <!-- Inspirada en foto 3: paleta rosa/azul/naranja arteli, tarjetas coloridas, limpio -->
+  <section id="ofertas" class="ofertas">
+    <div class="ofertas-header">
+      <p class="section-label">03 — Marketplace</p>
+      <h2>Encuentra tu próximo<br/><span class="highlight">proyecto</span></h2>
+      <p class="section-sub">Explora tareas según tu especialidad y acepta solo las que encajan con tu expertise.</p>
+    </div>
+
+    <!-- Filtros -->
+    <div class="filters-bar">
+      <div class="filter-group">
+        <label>Categoría</label>
+        <div class="filter-pills">
+          <button class="fpill active">Todos</button>
+          <button class="fpill">UX/UI</button>
+          <button class="fpill">Motion Graphics</button>
+          <button class="fpill">Branding</button>
+        </div>
+      </div>
+      <div class="filter-group">
+        <label>Nivel</label>
+        <div class="filter-pills">
+          <button class="fpill">Básico</button>
+          <button class="fpill active">Intermedio</button>
+          <button class="fpill">Avanzado</button>
+        </div>
+      </div>
+      <div class="filter-group">
+        <label>Entrega</label>
+        <div class="filter-pills">
+          <button class="fpill">Prototipo</button>
+          <button class="fpill">Animación</button>
+          <button class="fpill">Desarrollo</button>
+          <button class="fpill">Investigación</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tarjetas de proyectos -->
+    <div class="projects-grid">
+
+      <!-- Proyecto 1 -->
+      <div class="project-card card-pink">
+        <div class="card-top">
+          <span class="card-category">UX/UI</span>
+          <span class="card-level level-mid">Intermedio</span>
+        </div>
+        <h3 class="card-title">Rediseño de App de Delivery</h3>
+        <p class="card-desc">Optimizar la experiencia de compra y reducir abandono en el checkout.</p>
+        <div class="card-deliverables">
+          <span>✓ Research (benchmark)</span>
+          <span>✓ Wireframes</span>
+          <span>✓ Prototipo en Figma</span>
+          <span>✓ Testeo con usuarios</span>
+        </div>
+        <div class="card-footer">
+          <div class="card-meta">
+            <span class="budget">$8,000 MXN</span>
+            <span class="duration">3 semanas</span>
+          </div>
+          <div class="card-actions">
+            <button class="btn-card-sec" onclick="openModal()">Ver Detalles</button>
+            <button class="btn-card-pri">Aceptar Proyecto</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Proyecto 2 -->
+      <div class="project-card card-blue">
+        <div class="card-top">
+          <span class="card-category">Branding</span>
+          <span class="card-level level-adv">Avanzado</span>
+        </div>
+        <h3 class="card-title">Identidad Visual para Startup Fintech</h3>
+        <p class="card-desc">Crear sistema de identidad completo para empresa de pagos digitales emergente.</p>
+        <div class="card-deliverables">
+          <span>✓ Investigación de competencia</span>
+          <span>✓ Logotipo + variantes</span>
+          <span>✓ Manual de marca</span>
+          <span>✓ Kit de redes sociales</span>
+        </div>
+        <div class="card-footer">
+          <div class="card-meta">
+            <span class="budget">$18,000 MXN</span>
+            <span class="duration">6 semanas</span>
+          </div>
+          <div class="card-actions">
+            <button class="btn-card-sec" onclick="openModal()">Ver Detalles</button>
+            <button class="btn-card-pri">Aceptar Proyecto</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Proyecto 3 -->
+      <div class="project-card card-orange">
+        <div class="card-top">
+          <span class="card-category">Motion Graphics</span>
+          <span class="card-level level-bas">Básico</span>
+        </div>
+        <h3 class="card-title">Pack de Animaciones para Redes</h3>
+        <p class="card-desc">Crear set de 10 animaciones cortas para Instagram y TikTok de marca de moda.</p>
+        <div class="card-deliverables">
+          <span>✓ 10 animaciones .mp4</span>
+          <span>✓ Formato Stories y Feed</span>
+          <span>✓ Archivos editables AE</span>
+          <span>✓ Entrega en 1 semana</span>
+        </div>
+        <div class="card-footer">
+          <div class="card-meta">
+            <span class="budget">$5,500 MXN</span>
+            <span class="duration">1 semana</span>
+          </div>
+          <div class="card-actions">
+            <button class="btn-card-sec" onclick="openModal()">Ver Detalles</button>
+            <button class="btn-card-pri">Aceptar Proyecto</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Proyecto 4 -->
+      <div class="project-card card-light">
+        <div class="card-top">
+          <span class="card-category">UX/UI</span>
+          <span class="card-level level-adv">Avanzado</span>
+        </div>
+        <h3 class="card-title">Diseño de Dashboard SaaS</h3>
+        <p class="card-desc">Crear interfaz de analítica compleja para plataforma B2B de logística.</p>
+        <div class="card-deliverables">
+          <span>✓ Mapa de flujos</span>
+          <span>✓ Sistema de diseño</span>
+          <span>✓ 40+ pantallas</span>
+          <span>✓ Handoff para desarrollo</span>
+        </div>
+        <div class="card-footer">
+          <div class="card-meta">
+            <span class="budget">$25,000 MXN</span>
+            <span class="duration">8 semanas</span>
+          </div>
+          <div class="card-actions">
+            <button class="btn-card-sec" onclick="openModal()">Ver Detalles</button>
+            <button class="btn-card-pri">Aceptar Proyecto</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Proyecto 5 -->
+      <div class="project-card card-pink">
+        <div class="card-top">
+          <span class="card-category">Branding</span>
+          <span class="card-level level-mid">Intermedio</span>
+        </div>
+        <h3 class="card-title">Rebranding de Restaurante Local</h3>
+        <p class="card-desc">Renovar identidad de cadena de 5 restaurantes con nueva dirección visual.</p>
+        <div class="card-deliverables">
+          <span>✓ Nuevo logotipo</span>
+          <span>✓ Paleta + tipografía</span>
+          <span>✓ Menú impreso</span>
+          <span>✓ Señalética interior</span>
+        </div>
+        <div class="card-footer">
+          <div class="card-meta">
+            <span class="budget">$12,000 MXN</span>
+            <span class="duration">4 semanas</span>
+          </div>
+          <div class="card-actions">
+            <button class="btn-card-sec" onclick="openModal()">Ver Detalles</button>
+            <button class="btn-card-pri">Aceptar Proyecto</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Proyecto 6 -->
+      <div class="project-card card-blue">
+        <div class="card-top">
+          <span class="card-category">Motion Graphics</span>
+          <span class="card-level level-adv">Avanzado</span>
+        </div>
+        <h3 class="card-title">Tráiler de Producto Tech</h3>
+        <p class="card-desc">Video de lanzamiento de 90 segundos con modelado 3D, animación y voz en off.</p>
+        <div class="card-deliverables">
+          <span>✓ Storyboard aprobado</span>
+          <span>✓ Animación 3D</span>
+          <span>✓ Mezcla de audio</span>
+          <span>✓ Master 4K + versiones</span>
+        </div>
+        <div class="card-footer">
+          <div class="card-meta">
+            <span class="budget">$30,000 MXN</span>
+            <span class="duration">5 semanas</span>
+          </div>
+          <div class="card-actions">
+            <button class="btn-card-sec" onclick="openModal()">Ver Detalles</button>
+            <button class="btn-card-pri">Aceptar Proyecto</button>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /projects-grid -->
+  </section>
+
+  <!-- ===================== SECCIÓN 4: PROCESO ===================== -->
+  <!-- Inspirada en foto 4: fondo oscuro/azul profundo, tarjetas glassmorphism, elementos flotantes -->
+  <section id="proceso" class="proceso">
+    <div class="proceso-bg"></div>
+    <div class="proceso-content">
+      <div class="proceso-header">
+        <p class="section-label light">04 — Cómo Funciona</p>
+        <h2 class="light">De la oferta al<br/><span class="highlight-lime">pago seguro</span></h2>
+        <p class="section-sub light">Un proceso claro, transparente y protegido para clientes y diseñadores.</p>
+      </div>
+
+      <!-- Proyecto destacado / card interna -->
+      <div class="featured-project">
+        <div class="fp-header">
+          <div class="fp-meta">
+            <span class="fp-badge">UX/UI</span>
+            <h3>Rediseño de App de Delivery</h3>
+          </div>
+          <div class="fp-numbers">
+            <div class="fp-num"><span>$8,000 MXN</span><small>Presupuesto</small></div>
+            <div class="fp-num"><span>3 sem</span><small>Duración</small></div>
+            <div class="fp-num"><span>Intermedio</span><small>Nivel</small></div>
+          </div>
+        </div>
+        <p class="fp-desc">Optimizar la experiencia de compra y reducir abandono en el checkout de una app de comida a domicilio con más de 50,000 usuarios activos.</p>
+        <div class="fp-deliverables">
+          <h4>Entregables esperados</h4>
+          <div class="fp-list">
+            <div class="fp-item">📊 Research rápido (benchmark)</div>
+            <div class="fp-item">📐 Wireframes navegables</div>
+            <div class="fp-item">🎨 Prototipo en Figma</div>
+            <div class="fp-item">👥 Testeo básico con usuarios</div>
+          </div>
+        </div>
+        <div class="fp-actions">
+          <button class="btn-fp-sec" onclick="openModal()">Ver Detalles</button>
+          <button class="btn-fp-pri" onclick="openModal()">Aceptar Proyecto</button>
+        </div>
+      </div>
+
+      <!-- Pasos del proceso -->
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <h4>Explora y Acepta</h4>
+          <p>Revisa las tareas disponibles, filtra por especialidad y acepta el proyecto que encaje con tu expertise.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <h4>Acuerdo y Términos</h4>
+          <p>Ambas partes firman digitalmente los términos. El pago queda en custodia segura hasta entrega aprobada.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <h4>Entrega y Revisión</h4>
+          <p>El diseñador sube los entregables. El cliente tiene 72 horas para aprobar o solicitar ajustes.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">04</div>
+          <h4>Pago Liberado</h4>
+          <p>Al aprobarse el trabajo, el pago se libera automáticamente. Sin retrasos, sin intermediarios.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECCIÓN 5: CONTACTO ===================== -->
+  <!-- Inspirada en fotos 5 y 5.1: layout bento/grid con tarjetas, perfil photos, estilo Teamway -->
+  <section id="contacto" class="contacto">
+    <div class="contacto-header">
+      <p class="section-label">05 — Soporte</p>
+      <h2>Estamos aquí para<br/><span class="highlight">ayudarte</span></h2>
+      <p class="section-sub">Resolvemos dudas, problemas técnicos y situaciones entre clientes y diseñadores.</p>
+    </div>
+
+    <div class="support-bento">
+
+      <!-- Card principal: Tipos de problema -->
+      <div class="bento-card bento-wide bento-problems">
+        <h3>¿Qué necesitas resolver?</h3>
+        <div class="problem-grid">
+          <button class="problem-btn">
+            <span class="prob-icon">⏰</span>
+            Retraso en entrega
+          </button>
+          <button class="problem-btn">
+            <span class="prob-icon">💬</span>
+            Cliente no responde
+          </button>
+          <button class="problem-btn">
+            <span class="prob-icon">🎨</span>
+            Diseñador no responde
+          </button>
+          <button class="problem-btn">
+            <span class="prob-icon">💳</span>
+            Disputa de pago
+          </button>
+          <button class="problem-btn">
+            <span class="prob-icon">📁</span>
+            Problema con proyecto
+          </button>
+          <button class="problem-btn prob-cta">
+            <span class="prob-icon">🚨</span>
+            Reportar incidencia
+          </button>
+        </div>
+      </div>
+
+      <!-- Card: FAQ -->
+      <div class="bento-card bento-faq">
+        <h3>Centro de Ayuda</h3>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>¿Cuándo recibo mi pago?</summary>
+            <p>Los pagos se liberan automáticamente 72 horas después de que el cliente aprueba los entregables. Recibirás una notificación cuando el dinero esté disponible.</p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Qué pasa si el cliente no aprueba?</summary>
+            <p>Nuestro equipo de mediación revisará el caso. Si los entregables cumplen los términos acordados, el pago será liberado de todas formas.</p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Puedo cancelar un proyecto?</summary>
+            <p>Sí, antes de iniciar el trabajo. Una vez aceptado el proyecto, la cancelación requiere aprobación de ambas partes y puede implicar una comisión.</p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Cómo mejora mi reputación?</summary>
+            <p>Cada proyecto completado a tiempo y con buenas valoraciones suma puntos a tu perfil. Los diseñadores con mayor reputación aparecen primero en búsquedas.</p>
+          </details>
+        </div>
+      </div>
+
+      <!-- Card: Formulario de contacto -->
+      <div class="bento-card bento-form">
+        <h3>Escríbenos</h3>
+        <p class="form-sub">Tiempo de respuesta: menos de 4 horas.</p>
+        <form class="contact-form" onsubmit="return false;">
+          <div class="form-row">
+            <div class="form-field">
+              <label>Nombre</label>
+              <input type="text" placeholder="Tu nombre" />
+            </div>
+            <div class="form-field">
+              <label>Empresa / Proyecto</label>
+              <input type="text" placeholder="Nombre del proyecto" />
+            </div>
+          </div>
+          <div class="form-field">
+            <label>Email</label>
+            <input type="email" placeholder="tu@email.com" />
+          </div>
+          <div class="form-field">
+            <label>Asunto</label>
+            <input type="text" placeholder="¿En qué podemos ayudarte?" />
+          </div>
+          <div class="form-field">
+            <label>Mensaje</label>
+            <textarea placeholder="Describe tu situación con detalle..."></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Enviar mensaje →</button>
+        </form>
+      </div>
+
+      <!-- Card: Soporte rápido -->
+      <div class="bento-card bento-quick">
+        <h3>Soporte rápido</h3>
+        <p>Para emergencias, nuestro equipo está disponible 24/7.</p>
+        <div class="quick-links">
+          <a href="#" class="quick-link">💬 Chat en vivo</a>
+          <a href="#" class="quick-link">📞 Llamada de soporte</a>
+          <a href="#" class="quick-link">📧 <span class="__cf_email__" data-cfemail="3d4e524d524f49587d5c4f49585154135045">[email&#160;protected]</span></a>
+        </div>
+        <button class="btn-incident">🚨 Reportar incidencia</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="footer-logo">arteli<span>.</span></span>
+        <p>Diseño que conecta talento con oportunidades reales.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Twitter">✦</a>
+          <a href="#" aria-label="Instagram">◆</a>
+          <a href="#" aria-label="LinkedIn">▲</a>
+          <a href="#" aria-label="Behance">●</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h5>Plataforma</h5>
+          <a href="#inicio">Inicio</a>
+          <a href="#perfiles">Diseñadores</a>
+          <a href="#ofertas">Proyectos</a>
+          <a href="#proceso">Cómo funciona</a>
+        </div>
+        <div class="footer-col">
+          <h5>Ayuda</h5>
+          <a href="#contacto">Centro de ayuda</a>
+          <a href="#contacto">Soporte</a>
+          <a href="#contacto">Comunidad</a>
+          <a href="#">FAQs</a>
+        </div>
+        <div class="footer-col">
+          <h5>Legal</h5>
+          <a href="#">Términos de uso</a>
+          <a href="#">Privacidad</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Arteli. Todos los derechos reservados.</p>
+      <div class="footer-cta-block">
+        <span>¿Listo para conectar?</span>
+        <a href="#ofertas" class="footer-cta">Ver Proyectos ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== MODAL: DETALLE DEL PROYECTO ===================== -->
+  <div id="projectModal" class="modal-overlay" onclick="closeModal(event)">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <div class="modal-header">
+        <span class="modal-badge">UX/UI · Intermedio</span>
+        <h2>Rediseño de App de Delivery</h2>
+      </div>
+      <div class="modal-body">
+        <div class="modal-section">
+          <h4>Descripción completa</h4>
+          <p>La aplicación de delivery tiene una tasa de abandono del 68% en el proceso de checkout. El objetivo es identificar los puntos de fricción, proponer soluciones basadas en datos y prototiparlo en Figma para validación con usuarios reales.</p>
+        </div>
+        <div class="modal-section">
+          <h4>Objetivo del negocio</h4>
+          <p>Reducir el abandono en checkout de 68% a menos del 30% en un periodo de 90 días post-implementación.</p>
+        </div>
+        <div class="modal-section">
+          <h4>Perfil ideal del diseñador</h4>
+          <p>UX/UI con experiencia en apps de ecommerce o delivery. Dominio de Figma, conocimiento de heurísticas de Nielsen y experiencia en testeo con usuarios.</p>
+        </div>
+        <div class="modal-section">
+          <h4>Timeline</h4>
+          <div class="timeline">
+            <div class="tl-item"><span class="tl-date">Sem 1</span><span>Research + benchmark + análisis de datos</span></div>
+            <div class="tl-item"><span class="tl-date">Sem 2</span><span>Wireframes + presentación al cliente</span></div>
+            <div class="tl-item"><span class="tl-date">Sem 3</span><span>Prototipo Figma + testeo + entrega final</span></div>
+          </div>
+        </div>
+        <div class="modal-section modal-meta-row">
+          <div><h4>Método de pago</h4><p>Pago en custodia. 50% al inicio, 50% al aprobar entregables.</p></div>
+          <div><h4>Presupuesto</h4><p class="modal-price">$8,000 MXN</p></div>
+        </div>
+        <div class="modal-section">
+          <h4>Términos</h4>
+          <p>El diseñador cede los derechos del trabajo al cliente al recibir el pago total. Se permiten hasta 2 rondas de revisión por etapa.</p>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-fp-pri full-width" onclick="closeModal()">Aceptar Proyecto</button>
+      </div>
+    </div>
+  </div>
+
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+    // Hamburger menu
+    document.querySelector('.hamburger').addEventListener('click', () => {
+      document.querySelector('.nav-links').classList.toggle('open');
+    });
+
+    // Modal handlers
+    function openModal() {
+      document.getElementById('projectModal').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeModal(e) {
+      if (!e || e.target === document.getElementById('projectModal') || e.currentTarget.classList.contains('modal-close')) {
+        document.getElementById('projectModal').classList.remove('active');
+        document.body.style.overflow = '';
+      }
+    }
+
+    // Filter pills interactivity
+    document.querySelectorAll('.filter-pills').forEach(group => {
+      group.querySelectorAll('.fpill').forEach(pill => {
+        pill.addEventListener('click', () => {
+          group.querySelectorAll('.fpill').forEach(p => p.classList.remove('active'));
+          pill.classList.add('active');
+        });
+      });
+    });
+
+    // Scroll fade-in
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.08 });
+
+   
